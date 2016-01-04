@@ -17,7 +17,7 @@ The Open Traffic App is the interfaces that allows users to query data, plan rou
 ### 1. Open Traffic App
 
 
-1. Checkout the repo: https://github.com/WorldBank-Transport/traffic-engine-app (Last tested with commit: XXX)
+1. Checkout the repo: https://github.com/WorldBank-Transport/traffic-engine-app (Last tested with commit: 29c139685eea3ba171c41f6a825c23883ee3e01b)
 
 2. Configure using the README found in the repo
 
