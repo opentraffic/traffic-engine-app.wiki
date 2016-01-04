@@ -49,21 +49,21 @@ The Open Traffic App is the interfaces that allows users to query data, plan rou
 
 ### 1. Load the OpenStreetMap PBF (vector tiles) into the OSM server.
 
-a. The pbf for the Philippines can be found here: http://download.geofabrik.de/asia/philippines-latest.osm.pbf
+a. As an example, the pbf for the Philippines can be found here: http://download.geofabrik.de/asia/philippines-latest.osm.pbf
 
-b. create a folder 'testdata' right outside of osm-lib folder (cmds below are based on relative path)
+b. create a folder 'mapdata' right outside of osm-lib folder (cmds below are based on relative path)
 
 c. in terminal, get to osm-lib directory
 
-d. run cmd below ( this assumes you have a dir called /testdata and the pbf file is in it), it'll create test.db and import the pbf into it
+d. run cmd below ( this assumes you have a dir called /mapdata and the pbf file is in it), it'll create philippines.db and import the pbf into it
 
-`mvn exec:java -Dexec.mainClass="com.conveyal.osmlib.VanillaExtract" -Dexec.args="../testdata/test.db --load ../testdata/philippines-latest.osm.pbf"`
+`mvn exec:java -Dexec.mainClass="com.conveyal.osmlib.VanillaExtract" -Dexec.args="../mapdata/philippines.db --load ../mapdata/philippines-latest.osm.pbf"`
 
 ### 2. Start the traffic-engine.app
 
 From the traffic-engine-app directory, execute the following 
 
-`mvn exec:java -Dexec.mainClass="com.conveyal.osmlib.VanillaExtract" -Dexec.args="../testdata/test.db"`
+`mvn exec:java -Dexec.mainClass="com.conveyal.osmlib.VanillaExtract" -Dexec.args="../mapdata/philippines.db"`
 
 ### 3. Load the GPS Data
 
